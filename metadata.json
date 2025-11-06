@@ -1,0 +1,7 @@
+{
+  "name": "Vocab Builder AI",
+  "description": "An intelligent vocabulary dictionary app that uses Gemini AI to help you learn new words with definitions, images, and translations. Practice with AI-generated flashcards, crosswords, and quizzes using spaced repetition techniques.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
